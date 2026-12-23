@@ -1,0 +1,2 @@
+8d4dd1d16337b6eb597a47bd34415e5b8ed08efd76dda6bbc5c01cb1ee56f2e2  rd-workflow-agent-windows-x64.zip
+b5c295505e418e1c4f1b8ecf0ef96e7f8f37c4cd6ba7197aa971f6ef9972b516  rd-workflow-agent-macos-arm64.zip
